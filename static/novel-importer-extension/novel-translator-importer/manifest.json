@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Novel Translator Importer",
+  "version": "2.3.0",
+  "description": "Đọc chương và ảnh từ website truyện bạn chọn, chuyển về Novel Translator trên máy tính.",
+  "permissions": ["scripting"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "host_permissions": [
+    "https://127.0.0.1/*", "https://localhost/*",
+    "https://reigokaitranslations.com/*", "https://www.reigokaitranslations.com/*",
+    "https://i0.wp.com/*", "https://i1.wp.com/*", "https://i2.wp.com/*"
+  ],
+  "action": {"default_title": "Mở kết nối nhập truyện"},
+  "background": {"service_worker": "background.js"}
+}

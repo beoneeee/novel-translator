@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novel Translator</title>
+  <meta name="theme-color" content="#2f6f5e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Đọc truyện">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/pixel-cat-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="/icons/pixel-cat-apple-touch.png" sizes="180x180">
+  <script>
+    // áp theme trước khi vẽ để không bị nháy nền khi tải trang
+    try { const p = JSON.parse(localStorage.getItem('nt.prefs')) || {}, r = document.documentElement, lh = { tight: 1.6, airy: 1.95, wide: 2.15 }[p.lh];
+      if (p.theme && p.theme !== 'system') r.dataset.theme = p.theme;
+      if (lh) { r.dataset.lh = p.lh; r.style.setProperty('--read-lh', lh); }
+      if (p.align === 'justify') r.dataset.align = 'justify'; } catch (e) {}
+  </script>
+  <!-- tải sớm 2 font dùng ngay ở màn đầu (chữ giao diện + chữ đọc, bộ ký tự tiếng Việt) -->
+  <link rel="preload" href="/fonts/bevietnampro-400-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/bevietnampro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/literata-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/ui-shell.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <link rel="stylesheet" href="/manga.css">
+  <link rel="stylesheet" href="/reader-tools.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Chuyển tới nội dung</a>
+  <header id="app-header"></header>
+  <div id="app">
+    <aside id="side"></aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <div id="prefs" class="prefs" role="dialog" aria-labelledby="prefs-t" tabindex="-1" hidden></div>
+  <div id="toast" hidden></div>
+  <script src="/ui-shell.js"></script>
+  <script src="/offline.js"></script>
+  <script src="/app.js"></script>
+  <script src="/notebook.js"></script>
+  <script src="/volumes.js"></script>
+  <script src="/translation-review.js"></script>
+  <script src="/reader-tools.js"></script>
+  <script src="/lettering.js"></script>
+  <script src="/manga.js"></script>
+  <script src="/mangadex.js"></script>
+<script src="/manga-files.js"></script>
+</body>
+</html>

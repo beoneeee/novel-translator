@@ -1,0 +1,4 @@
+Mozilla Readability
+https://github.com/mozilla/readability
+Commit: ab4027a8b37669745016869a37a504727992b2ba
+License: Apache-2.0 (LICENSE.md and NOTICE included)

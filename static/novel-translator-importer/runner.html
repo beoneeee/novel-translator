@@ -1,0 +1,14 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhập truyện qua Chrome</title><link rel="stylesheet" href="runner.css"></head>
+<body><main><h1>Nhập truyện qua Chrome</h1>
+<p>Giữ tab này mở trong lúc nhập. Tiện ích đọc tab truyện bạn chọn và chuyển nội dung về app trên máy tính này. Khi kết nối lần đầu, cho phép truy cập website để dùng với nhiều nguồn truyện và máy chủ ảnh.</p>
+<label for="app-url">Địa chỉ Novel Translator</label><input id="app-url" type="url" value="https://127.0.0.1:8000">
+<div class="buttons"><button id="connect">Kết nối</button><button id="disconnect" disabled>Ngắt kết nối</button></div>
+<p id="status" role="status" aria-live="polite">Chưa kết nối.</p>
+<ol><li>Bật server Novel Translator và kết nối tiện ích tại đây.</li>
+<li>Trong app → Chương → Nhập truyện từ link, điền link, số chương và bấm Bắt đầu. Trang có bố cục đặc biệt có thể chọn vùng nội dung và nút chương tiếp trong phần tùy chỉnh.</li>
+<li>Chrome tự mở tab truyện, đọc chương và chuyển sang chương tiếp. Nếu trang yêu cầu xác minh, tự xử lý trong tab truyện đó; tiện ích chỉ chờ bạn, không tự giải xác minh.</li>
+<li>Bấm Hủy tác vụ trong app nếu muốn dừng. Các chương đã lưu vẫn còn.</li></ol>
+<p>Chương đã có được bỏ qua và vẫn tính vào số chương liên tiếp bạn yêu cầu. Không đóng tab kết nối hoặc tab truyện khi đang nhập.</p>
+<pre id="log" aria-label="Nhật ký nhập chương"></pre></main><script src="runner.js"></script></body></html>
